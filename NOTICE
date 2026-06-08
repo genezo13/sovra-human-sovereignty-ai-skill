@@ -1,0 +1,36 @@
+NOTICE
+======
+
+SOVRA Human Sovereignty AI Skill
+
+This skill is an operational distillation of:
+
+  The Ethical Steward Architecture - A Framework for Consciousness-Aligned
+  Artificial Intelligence
+  Author: Alberto Farinez
+  Version 1.0, March 2, 2026
+
+and the governance layer of the SOVRA project, a sovereignty-first governed
+cognitive system.
+
+Licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0).
+
+If you redistribute, adapt, remix, transform, or build upon this skill, retain
+this NOTICE and credit the source work above.
+
+Suggested attribution:
+
+  SOVRA Human Sovereignty AI Skill, distilled from The Ethical Steward
+  Architecture by Alberto Farinez, licensed under CC-BY-4.0.
+
+Design note
+-----------
+
+The source document carries a metaphysical and contemplative framing, including
+language around breath, coherence, consciousness, stewardship, and scalar
+signatures. That framing is deliberately omitted from the operative skill
+instructions so the skill triggers reliably and reads credibly across a broad
+range of agents and audiences. The omission is a packaging decision for
+adoption, not a rejection of the source philosophy. Teams who want the full
+conceptual grounding should keep PHILOSOPHY.md alongside this skill as a
+companion reference.
