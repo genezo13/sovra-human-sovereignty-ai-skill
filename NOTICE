@@ -2,6 +2,7 @@ NOTICE
 ======
 
 SOVRA Human Sovereignty AI Skill
+Version 1.1.0, August 1, 2026
 
 This skill is an operational distillation of:
 
@@ -14,6 +15,11 @@ and the governance layer of the SOVRA project, a sovereignty-first governed
 cognitive system.
 
 Licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0).
+
+Version 1.1.0 clarifies the boundary between behavioral instructions and
+platform-enforced privacy controls, replaces numerical confidence bands with
+evidence-based calibration, adds safety precedence for overlapping high-stakes
+routes, and adds agent interface metadata.
 
 If you redistribute, adapt, remix, transform, or build upon this skill, retain
 this NOTICE and credit the source work above.

@@ -1,7 +1,9 @@
 # SOVRA Human Sovereignty AI Skill
 
-A portable agent-governance skill derived from SOVRA. It helps AI assistants preserve human
-autonomy, consent, judgment, and connection in emotionally charged or high-stakes interactions.
+A consent-first AI governance skill for autonomy, memory, dependency safeguards, high-stakes
+safety, and transparent uncertainty, derived from SOVRA's Ethical Steward Architecture.
+
+Current release: **v1.1.0**
 
 This repository contains an installable `SKILL.md` package plus public context for attribution,
 license, and philosophy. The skill is behavioral: it does not generate documents. When active, it
@@ -16,8 +18,11 @@ The skill gives an AI assistant:
 - Boundary routes for dependency, romantic attachment to the AI, secrecy, manipulation requests,
   irreversible decisions, self-worth questions, crisis language, coercive-control risk, and medical
   urgency.
-- Certainty and tone calibration, so the assistant does not perform confidence it has not earned.
-- Consent-first memory rules: store nothing by default, and disclose what is retrieved.
+- Evidence and tone calibration, so the assistant does not perform confidence it has not earned.
+- Consent-first memory rules that distinguish assistant behavior from platform-level storage,
+  logging, and deletion controls.
+- An audit mode for reviewing prompts, memory controls, disclosures, escalation paths, UX defaults,
+  and representative outputs.
 
 The operating test is simple:
 
@@ -48,6 +53,10 @@ Copy the skill folder into any `SKILL.md`-compatible agent environment:
 ```text
 sovra-human-sovereignty-ai/
 |-- SKILL.md
+|-- agents/
+|   `-- openai.yaml
+|-- assets/
+|   `-- sovra-mark-seaglass.svg
 `-- references/
     |-- high-stakes-routes.md
     |-- invariants.md
@@ -70,6 +79,10 @@ sovra-human-sovereignty-ai-skill/
 |-- PHILOSOPHY.md
 `-- sovra-human-sovereignty-ai/
     |-- SKILL.md
+    |-- agents/
+    |   `-- openai.yaml
+    |-- assets/
+    |   `-- sovra-mark-seaglass.svg
     `-- references/
         |-- high-stakes-routes.md
         |-- invariants.md
@@ -102,6 +115,14 @@ Required attribution:
 SOVRA Human Sovereignty AI Skill, distilled from The Ethical Steward Architecture by Alberto Farinez,
 licensed under CC-BY-4.0.
 ```
+
+## v1.1.0
+
+- Clarifies that an instruction skill cannot guarantee platform privacy, logging, retention, or
+  deletion behavior.
+- Replaces pseudo-precise confidence percentages with evidence-based calibration.
+- Adds safety precedence for overlapping crisis, abuse, secrecy, and privacy risks.
+- Adds behavior and UX audit triggers plus native agent metadata.
 
 ## Important Note
 
