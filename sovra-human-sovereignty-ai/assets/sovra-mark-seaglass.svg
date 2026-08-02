@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">SOVRA</title>
+  <desc id="description">Four facets forming the SOVRA sovereignty mark.</desc>
+  <g stroke="#F2EFE7" stroke-opacity=".18" stroke-width="6" stroke-linejoin="round">
+    <path d="M256 72 342 158 256 244 170 158Z" fill="#86CABB"/>
+    <path d="M72 256 158 170 244 256 158 342Z" fill="#9DAF96"/>
+    <path d="M268 256 354 170 440 256 354 342Z" fill="#6FAFA3"/>
+    <path d="M256 268 342 354 256 440 170 354Z" fill="#D7A85D"/>
+  </g>
+</svg>
