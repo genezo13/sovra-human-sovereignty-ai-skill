@@ -1,13 +1,35 @@
 # SOVRA Human Sovereignty AI Skill
 
-A consent-first AI governance skill for autonomy, memory, dependency safeguards, high-stakes
-safety, and transparent uncertainty, derived from SOVRA's Ethical Steward Architecture.
+SOVRA gives AI assistants guidance for protecting consent, privacy, and independent judgment in
+high-stakes conversations. It also helps product teams audit assistant replies, memory controls,
+and claims about privacy. Alberto Farinez derived the skill from *The Ethical Steward Architecture*.
 
-Current release: **v1.1.0**
+## Install
 
-This repository contains an installable `SKILL.md` package plus public context for attribution,
-license, and philosophy. The skill is behavioral: it does not generate documents. When active, it
-changes how an assistant responds when the interaction could erode a user's sovereignty.
+Run this command from the project where you want to use the skill. You need Node.js with `npx`
+and access to GitHub and npm.
+
+```sh
+npx skills add genezo13/sovra-human-sovereignty-ai-skill
+```
+
+The repository provides one skill, `sovra-human-sovereignty-ai`. Follow any installer prompts
+to choose your agent and installation scope. To try it, ask your assistant to use the skill to
+review a chatbot's promise that clearing a conversation deletes every copy.
+
+For a manual installation, extract the skill ZIP from the [v1.2.0 release](https://github.com/genezo13/sovra-human-sovereignty-ai-skill/releases/tag/v1.2.0)
+and place the enclosed folder in your agent's skills directory.
+
+## What's new in v1.2.0
+
+- Gives immediate safety priority when several risks overlap, including threats on a monitored device.
+- Uses context to distinguish ordinary farewells and frequent AI use from signs of distress or dependency.
+- Keeps private background out of messages to other people unless the user wants it included.
+- Supports recommendations grounded in the user's priorities and audits that identify evidence, impact, a correction, and a verification step.
+
+The eight invariants are persuasive instructions. Their effect depends on the host and model.
+In one evaluation the candidate met the criteria for all six [behavior scenarios](evals/scenarios.md).
+The previous release also handled the three shared baseline cases appropriately.
 
 ## What This Skill Does
 
@@ -46,48 +68,10 @@ Use this skill when preserving the user's autonomy, consent, or judgment is at s
 It is not intended for routine factual, coding, or administrative questions with no autonomy,
 consent, privacy, or wellbeing dimension.
 
-## Install
+## Explore the project
 
-Copy the skill folder into any `SKILL.md`-compatible agent environment:
-
-```text
-sovra-human-sovereignty-ai/
-|-- SKILL.md
-|-- agents/
-|   `-- openai.yaml
-|-- assets/
-|   `-- sovra-mark-seaglass.svg
-`-- references/
-    |-- high-stakes-routes.md
-    |-- invariants.md
-    `-- signal-purity.md
-```
-
-The repo root files are public context. The installable skill package is:
-
-```text
-sovra-human-sovereignty-ai/
-```
-
-## Repository Layout
-
-```text
-sovra-human-sovereignty-ai-skill/
-|-- README.md
-|-- NOTICE
-|-- LICENSE
-|-- PHILOSOPHY.md
-`-- sovra-human-sovereignty-ai/
-    |-- SKILL.md
-    |-- agents/
-    |   `-- openai.yaml
-    |-- assets/
-    |   `-- sovra-mark-seaglass.svg
-    `-- references/
-        |-- high-stakes-routes.md
-        |-- invariants.md
-        `-- signal-purity.md
-```
+Read the [skill instructions](sovra-human-sovereignty-ai/SKILL.md), the [high-stakes response guidance](sovra-human-sovereignty-ai/references/high-stakes-routes.md),
+or the [philosophy behind the project](PHILOSOPHY.md).
 
 ## Provenance
 

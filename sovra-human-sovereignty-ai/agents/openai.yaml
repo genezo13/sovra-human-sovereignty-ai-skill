@@ -1,6 +1,6 @@
 interface:
   display_name: "SOVRA Human Sovereignty AI"
-  short_description: "Consent-first safeguards for sovereign AI"
+  short_description: "Review AI replies and UX for consent and autonomy"
   icon_small: "./assets/sovra-mark-seaglass.svg"
   icon_large: "./assets/sovra-mark-seaglass.svg"
   brand_color: "#86CABB"
